@@ -1,0 +1,15 @@
+{
+    "name": "my-code-agent",
+    "version": "1.0.0",
+    "description": "A code agent for my project",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "start": "node server.js" 
+    },
+    "author": "gguoyu",
+    "license": "MIT",
+    "dependencies": {
+        "openai": "^4.28.0"
+    }
+}
